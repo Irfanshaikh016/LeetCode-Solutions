@@ -1,6 +1,5 @@
 # Pandas Complete Learning Notes
-A beginner-friendly reference for the most-used Pandas concepts, with
-examples. Install first:
+> A beginner-friendly reference for the most-used Pandas concepts, with examples. Install first:
 pip install pandas numpy openpyxl
 import pandas as pd
 import numpy as np
